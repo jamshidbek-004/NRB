@@ -1,0 +1,418 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page60710847.html
+
+RewriteEngine On
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/project6555803/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^prr$ page106076226.html [NC]
+RewriteRule ^prr/$ page106076226.html [NC]
+
+RewriteRule ^an$ page86170696.html [NC]
+RewriteRule ^an/$ page86170696.html [NC]
+
+RewriteRule ^on$ page109058646.html [NC]
+RewriteRule ^on/$ page109058646.html [NC]
+
+RewriteRule ^mc$ page103425706.html [NC]
+RewriteRule ^mc/$ page103425706.html [NC]
+
+RewriteRule ^royxatdanotish$ page115360436.html [NC]
+RewriteRule ^royxatdanotish/$ page115360436.html [NC]
+
+RewriteRule ^09$ page60710847.html [NC]
+RewriteRule ^09/$ page60710847.html [NC]
+
+RewriteRule ^ra$ page94868676.html [NC]
+RewriteRule ^ra/$ page94868676.html [NC]
+
+RewriteRule ^br$ page85977796.html [NC]
+RewriteRule ^br/$ page85977796.html [NC]
+
+RewriteRule ^andijan$ page86170686.html [NC]
+RewriteRule ^andijan/$ page86170686.html [NC]
+
+RewriteRule ^19-dekabr$ page101607756.html [NC]
+RewriteRule ^19-dekabr/$ page101607756.html [NC]
+
+RewriteRule ^bio$ page103401596.html [NC]
+RewriteRule ^bio/$ page103401596.html [NC]
+
+RewriteRule ^omadustaxonasinatijalari$ page52751501.html [NC]
+RewriteRule ^omadustaxonasinatijalari/$ page52751501.html [NC]
+
+RewriteRule ^pr$ page106521766.html [NC]
+RewriteRule ^pr/$ page106521766.html [NC]
+
+RewriteRule ^buhoroo$ page85830386.html [NC]
+RewriteRule ^buhoroo/$ page85830386.html [NC]
+
+RewriteRule ^9-mart$ page122829306.html [NC]
+RewriteRule ^9-mart/$ page122829306.html [NC]
+
+RewriteRule ^bolalarandijon$ page106566426.html [NC]
+RewriteRule ^bolalarandijon/$ page106566426.html [NC]
+
+RewriteRule ^11-12$ page94834786.html [NC]
+RewriteRule ^11-12/$ page94834786.html [NC]
+
+RewriteRule ^buxoro$ page90533016.html [NC]
+RewriteRule ^buxoro/$ page90533016.html [NC]
+
+RewriteRule ^kozkursitg$ page124858806.html [NC]
+RewriteRule ^kozkursitg/$ page124858806.html [NC]
+
+RewriteRule ^prthanks$ page106835416.html [NC]
+RewriteRule ^prthanks/$ page106835416.html [NC]
+
+RewriteRule ^kurslar$ page61010919.html [NC]
+RewriteRule ^kurslar/$ page61010919.html [NC]
+
+RewriteRule ^4fevral$ page61705755.html [NC]
+RewriteRule ^4fevral/$ page61705755.html [NC]
+
+RewriteRule ^bolalaranr$ page106566436.html [NC]
+RewriteRule ^bolalaranr/$ page106566436.html [NC]
+
+RewriteRule ^baxtliayolsirlaritg$ page124859736.html [NC]
+RewriteRule ^baxtliayolsirlaritg/$ page124859736.html [NC]
+
+RewriteRule ^kurslarr$ page62711405.html [NC]
+RewriteRule ^kurslarr/$ page62711405.html [NC]
+
+RewriteRule ^12-sentabrr$ page62718275.html [NC]
+RewriteRule ^12-sentabrr/$ page62718275.html [NC]
+
+RewriteRule ^7-may$ page62944687.html [NC]
+RewriteRule ^7-may/$ page62944687.html [NC]
+
+RewriteRule ^ozgarishnuqtasi$ page63714255.html [NC]
+RewriteRule ^ozgarishnuqtasi/$ page63714255.html [NC]
+
+RewriteRule ^3mart$ page63934527.html [NC]
+RewriteRule ^3mart/$ page63934527.html [NC]
+
+RewriteRule ^msy$ page64925805.html [NC]
+RewriteRule ^msy/$ page64925805.html [NC]
+
+RewriteRule ^msn$ page66111571.html [NC]
+RewriteRule ^msn/$ page66111571.html [NC]
+
+RewriteRule ^2bosqich$ page66464395.html [NC]
+RewriteRule ^2bosqich/$ page66464395.html [NC]
+
+RewriteRule ^paxod2025$ page66636539.html [NC]
+RewriteRule ^paxod2025/$ page66636539.html [NC]
+
+RewriteRule ^poxod$ page66997889.html [NC]
+RewriteRule ^poxod/$ page66997889.html [NC]
+
+RewriteRule ^trening$ page68089469.html [NC]
+RewriteRule ^trening/$ page68089469.html [NC]
+
+RewriteRule ^8may$ page68399949.html [NC]
+RewriteRule ^8may/$ page68399949.html [NC]
+
+RewriteRule ^baraka$ page32295098.html [NC]
+RewriteRule ^baraka/$ page32295098.html [NC]
+
+RewriteRule ^iyun$ page69644659.html [NC]
+RewriteRule ^iyun/$ page69644659.html [NC]
+
+RewriteRule ^7$ page72004843.html [NC]
+RewriteRule ^7/$ page72004843.html [NC]
+
+RewriteRule ^r$ page72865407.html [NC]
+RewriteRule ^r/$ page72865407.html [NC]
+
+RewriteRule ^muamolarsabablaryechimlar$ page118928476.html [NC]
+RewriteRule ^muamolarsabablaryechimlar/$ page118928476.html [NC]
+
+RewriteRule ^smm$ page60698825.html [NC]
+RewriteRule ^smm/$ page60698825.html [NC]
+
+RewriteRule ^targetttt$ page60695207.html [NC]
+RewriteRule ^targetttt/$ page60695207.html [NC]
+
+RewriteRule ^yanvar$ page60664621.html [NC]
+RewriteRule ^yanvar/$ page60664621.html [NC]
+
+RewriteRule ^webinarrahmat$ page57865855.html [NC]
+RewriteRule ^webinarrahmat/$ page57865855.html [NC]
+
+RewriteRule ^1oz$ page61012451.html [NC]
+RewriteRule ^1oz/$ page61012451.html [NC]
+
+RewriteRule ^aatarget$ page73511755.html [NC]
+RewriteRule ^aatarget/$ page73511755.html [NC]
+
+RewriteRule ^anrahmat$ page73513815.html [NC]
+RewriteRule ^anrahmat/$ page73513815.html [NC]
+
+RewriteRule ^target$ page73814807.html [NC]
+RewriteRule ^target/$ page73814807.html [NC]
+
+RewriteRule ^atarget$ page73915191.html [NC]
+RewriteRule ^atarget/$ page73915191.html [NC]
+
+RewriteRule ^soglomayol$ page33297150.html [NC]
+RewriteRule ^soglomayol/$ page33297150.html [NC]
+
+RewriteRule ^salomatlikhaftasi$ page41235677.html [NC]
+RewriteRule ^salomatlikhaftasi/$ page41235677.html [NC]
+
+RewriteRule ^farzand$ page38438921.html [NC]
+RewriteRule ^farzand/$ page38438921.html [NC]
+
+RewriteRule ^maxsustaklif$ page38673848.html [NC]
+RewriteRule ^maxsustaklif/$ page38673848.html [NC]
+
+RewriteRule ^baxtliayol_target$ page34587698.html [NC]
+RewriteRule ^baxtliayol_target/$ page34587698.html [NC]
+
+RewriteRule ^baxtliayol_media$ page63824093.html [NC]
+RewriteRule ^baxtliayol_media/$ page63824093.html [NC]
+
+RewriteRule ^ayollarkursii$ page66117535.html [NC]
+RewriteRule ^ayollarkursii/$ page66117535.html [NC]
+
+RewriteRule ^arahmat$ page71050491.html [NC]
+RewriteRule ^arahmat/$ page71050491.html [NC]
+
+RewriteRule ^webinar$ page73783115.html [NC]
+RewriteRule ^webinar/$ page73783115.html [NC]
+
+RewriteRule ^rahmot$ page73840125.html [NC]
+RewriteRule ^rahmot/$ page73840125.html [NC]
+
+RewriteRule ^register$ page74066325.html [NC]
+RewriteRule ^register/$ page74066325.html [NC]
+
+RewriteRule ^pay$ page74071323.html [NC]
+RewriteRule ^pay/$ page74071323.html [NC]
+
+RewriteRule ^25$ page67994663.html [NC]
+RewriteRule ^25/$ page67994663.html [NC]
+
+RewriteRule ^videozapis$ page74117651.html [NC]
+RewriteRule ^videozapis/$ page74117651.html [NC]
+
+RewriteRule ^video$ page74120251.html [NC]
+RewriteRule ^video/$ page74120251.html [NC]
+
+RewriteRule ^soglomlashtirish$ page55915883.html [NC]
+RewriteRule ^soglomlashtirish/$ page55915883.html [NC]
+
+RewriteRule ^rahmat$ page55915889.html [NC]
+RewriteRule ^rahmat/$ page55915889.html [NC]
+
+RewriteRule ^vebinar$ page30116837.html [NC]
+RewriteRule ^vebinar/$ page30116837.html [NC]
+
+RewriteRule ^health-payment-online$ page69449945.html [NC]
+RewriteRule ^health-payment-online/$ page69449945.html [NC]
+
+RewriteRule ^kursi-may-2025$ page69556903.html [NC]
+RewriteRule ^kursi-may-2025/$ page69556903.html [NC]
+
+RewriteRule ^health-may-payment$ page69557077.html [NC]
+RewriteRule ^health-may-payment/$ page69557077.html [NC]
+
+RewriteRule ^soglomlashtirish-kursi-may$ page69446569.html [NC]
+RewriteRule ^soglomlashtirish-kursi-may/$ page69446569.html [NC]
+
+RewriteRule ^rahmat-12$ page76557386.html [NC]
+RewriteRule ^rahmat-12/$ page76557386.html [NC]
+
+RewriteRule ^17-oktabr$ page76653246.html [NC]
+RewriteRule ^17-oktabr/$ page76653246.html [NC]
+
+RewriteRule ^webinarr$ page76719976.html [NC]
+RewriteRule ^webinarr/$ page76719976.html [NC]
+
+RewriteRule ^webinarlead$ page77309916.html [NC]
+RewriteRule ^webinarlead/$ page77309916.html [NC]
+
+RewriteRule ^9-kunlik-dastur$ page61762901.html [NC]
+RewriteRule ^9-kunlik-dastur/$ page61762901.html [NC]
+
+RewriteRule ^shohruhn-rahmat$ page47910993.html [NC]
+RewriteRule ^shohruhn-rahmat/$ page47910993.html [NC]
+
+RewriteRule ^royxatdan-otish$ page68460759.html [NC]
+RewriteRule ^royxatdan-otish/$ page68460759.html [NC]
+
+RewriteRule ^tolov$ page68463979.html [NC]
+RewriteRule ^tolov/$ page68463979.html [NC]
+
+RewriteRule ^online-shn$ page68066255.html [NC]
+RewriteRule ^online-shn/$ page68066255.html [NC]
+
+RewriteRule ^masterklass$ page87899686.html [NC]
+RewriteRule ^masterklass/$ page87899686.html [NC]
+
+RewriteRule ^online-9-kunlik-dastur$ page68240717.html [NC]
+RewriteRule ^online-9-kunlik-dastur/$ page68240717.html [NC]
+
+RewriteRule ^kozoynaksiz_hayot$ page59420505.html [NC]
+RewriteRule ^kozoynaksiz_hayot/$ page59420505.html [NC]
+
+RewriteRule ^videozapiss$ page87857406.html [NC]
+RewriteRule ^videozapiss/$ page87857406.html [NC]
+
+RewriteRule ^kozoynaksiz_hayot1$ page67280139.html [NC]
+RewriteRule ^kozoynaksiz_hayot1/$ page67280139.html [NC]
+
+RewriteRule ^eyes$ page67418771.html [NC]
+RewriteRule ^eyes/$ page67418771.html [NC]
+
+RewriteRule ^masterklasss$ page69045369.html [NC]
+RewriteRule ^masterklasss/$ page69045369.html [NC]
+
+RewriteRule ^master-klass-20-may-2025$ page69098201.html [NC]
+RewriteRule ^master-klass-20-may-2025/$ page69098201.html [NC]
+
+RewriteRule ^koz-payment-online$ page69200355.html [NC]
+RewriteRule ^koz-payment-online/$ page69200355.html [NC]
+
+RewriteRule ^kqt-23-29-may$ page69293837.html [NC]
+RewriteRule ^kqt-23-29-may/$ page69293837.html [NC]
+
+RewriteRule ^rahmat1$ page42432784.html [NC]
+RewriteRule ^rahmat1/$ page42432784.html [NC]
+
+RewriteRule ^chegarasizmuvaffaqiyat_media$ page64404189.html [NC]
+RewriteRule ^chegarasizmuvaffaqiyat_media/$ page64404189.html [NC]
+
+RewriteRule ^intensiv$ page66954611.html [NC]
+RewriteRule ^intensiv/$ page66954611.html [NC]
+
+RewriteRule ^25april$ page66965077.html [NC]
+RewriteRule ^25april/$ page66965077.html [NC]
+
+RewriteRule ^mf$ page79209956.html [NC]
+RewriteRule ^mf/$ page79209956.html [NC]
+
+RewriteRule ^bolalarkursi$ page64899947.html [NC]
+RewriteRule ^bolalarkursi/$ page64899947.html [NC]
+
+RewriteRule ^rahmatbolalar$ page64977117.html [NC]
+RewriteRule ^rahmatbolalar/$ page64977117.html [NC]
+
+RewriteRule ^2oz$ page66585587.html [NC]
+RewriteRule ^2oz/$ page66585587.html [NC]
+
+RewriteRule ^2ozd$ page67419893.html [NC]
+RewriteRule ^2ozd/$ page67419893.html [NC]
+
+RewriteRule ^3kunlik$ page70050047.html [NC]
+RewriteRule ^3kunlik/$ page70050047.html [NC]
+
+RewriteRule ^rahmat3$ page70145539.html [NC]
+RewriteRule ^rahmat3/$ page70145539.html [NC]
+
+RewriteRule ^restart$ page80399106.html [NC]
+RewriteRule ^restart/$ page80399106.html [NC]
+
+RewriteRule ^munosabatlar-garmoniyasi$ page110761896.html [NC]
+RewriteRule ^munosabatlar-garmoniyasi/$ page110761896.html [NC]
+
+RewriteRule ^intuition$ page63212179.html [NC]
+RewriteRule ^intuition/$ page63212179.html [NC]
+
+RewriteRule ^rahmat-munosabatlar$ page110868956.html [NC]
+RewriteRule ^rahmat-munosabatlar/$ page110868956.html [NC]
+
+RewriteRule ^umurtqakursi$ page66739971.html [NC]
+RewriteRule ^umurtqakursi/$ page66739971.html [NC]
+
+RewriteRule ^rahmatumurtqakursi$ page66855217.html [NC]
+RewriteRule ^rahmatumurtqakursi/$ page66855217.html [NC]
+
+RewriteRule ^rus$ page83417476.html [NC]
+RewriteRule ^rus/$ page83417476.html [NC]
+
+RewriteRule ^russ$ page83430766.html [NC]
+RewriteRule ^russ/$ page83430766.html [NC]
+
+RewriteRule ^w$ page90260446.html [NC]
+RewriteRule ^w/$ page90260446.html [NC]
+
+RewriteRule ^29oct$ page90897546.html [NC]
+RewriteRule ^29oct/$ page90897546.html [NC]
+
+RewriteRule ^youtube$ page90916406.html [NC]
+RewriteRule ^youtube/$ page90916406.html [NC]
+
+RewriteRule ^ayollarkursi$ page100277486.html [NC]
+RewriteRule ^ayollarkursi/$ page100277486.html [NC]
+
+RewriteRule ^telegramads$ page92497846.html [NC]
+RewriteRule ^telegramads/$ page92497846.html [NC]
+
+RewriteRule ^222$ page92745886.html [NC]
+RewriteRule ^222/$ page92745886.html [NC]
+
+RewriteRule ^yti$ page94858226.html [NC]
+RewriteRule ^yti/$ page94858226.html [NC]
+
+RewriteRule ^mfyt$ page95423596.html [NC]
+RewriteRule ^mfyt/$ page95423596.html [NC]
+
+RewriteRule ^mfi$ page96194056.html [NC]
+RewriteRule ^mfi/$ page96194056.html [NC]
+
+RewriteRule ^mk$ page96888926.html [NC]
+RewriteRule ^mk/$ page96888926.html [NC]
+
+RewriteRule ^sd$ page101402666.html [NC]
+RewriteRule ^sd/$ page101402666.html [NC]
+
+RewriteRule ^aky$ page105070786.html [NC]
+RewriteRule ^aky/$ page105070786.html [NC]
+
+RewriteRule ^ak$ page108817566.html [NC]
+RewriteRule ^ak/$ page108817566.html [NC]
+
+RewriteRule ^ash$ page105115336.html [NC]
+RewriteRule ^ash/$ page105115336.html [NC]
+
+RewriteRule ^b$ page72241493.html [NC]
+RewriteRule ^b/$ page72241493.html [NC]
+
+RewriteRule ^farzandimga_psixologik_yordam$ page70744091.html [NC]
+RewriteRule ^farzandimga_psixologik_yordam/$ page70744091.html [NC]
+
+RewriteRule ^fpy$ page70714875.html [NC]
+RewriteRule ^fpy/$ page70714875.html [NC]
+
+RewriteRule ^tr$ page111001786.html [NC]
+RewriteRule ^tr/$ page111001786.html [NC]
+
+RewriteRule ^1$ page111423626.html [NC]
+RewriteRule ^1/$ page111423626.html [NC]
+
+RewriteRule ^nurliramazon$ page118673046.html [NC]
+RewriteRule ^nurliramazon/$ page118673046.html [NC]
+
+RewriteRule ^chegarasiz-muvaffaqiyat$ page121875926.html [NC]
+RewriteRule ^chegarasiz-muvaffaqiyat/$ page121875926.html [NC]
+
+RewriteRule ^tgkanal$ page122571896.html [NC]
+RewriteRule ^tgkanal/$ page122571896.html [NC]
+
+RewriteRule ^targetu$ page125724556.html [NC]
+RewriteRule ^targetu/$ page125724556.html [NC]
+
+RewriteRule ^yt$ page126097066.html [NC]
+RewriteRule ^yt/$ page126097066.html [NC]
+
+RewriteRule ^members/ ma_start.html [NC,L]
+
+
